@@ -1,0 +1,12 @@
+[project]
+name = "EasyShop_4T1mtR"
+version = "1.0.0"
+authors = [
+    {name = "Zachary"}
+]
+description = "A localized retail management system."
+readme = "README.md"
+requires-python = ">=3.10"
+
+[tool.setuptools]
+packages = ["core", "backend"]
